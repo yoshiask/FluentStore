@@ -47,4 +47,4 @@ Several sources are currently supported, with several more planned for the futur
 Fluent Store only requires Windows 10 version 1809 (build 17763) or any version of Windows 11. Stripped down or de-bloated Windows installs are not supported.
 
 ### I've just installed Fluent Store and my Home page is blank!
-This can happen when plugins are not available, possibly due to a propgram or internet error during first-time setup. The setup can be re-attempted by clicking on `Settings > Plugins > Default Plugins > Reinstall...`.
+This can happen when plugins are not available, possibly due to a program or internet error during first-time setup. The setup can be re-attempted by clicking on `Settings > Plugins > Default Plugins > Reinstall...`.
